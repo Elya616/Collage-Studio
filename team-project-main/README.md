@@ -1,12 +1,4 @@
 # Ctrl Collage
-## Team Information
-### Team Members
-- Rowan Parkinson
-- Niki Zhang
-- Elya Fan
-- Gwen Gao
-- Alex Heo
-- Kyra Park
 ---
 ## Project Description
 A digital collage app that supporting creation, customization, and project sharing. 
@@ -371,16 +363,6 @@ Alternative Flows:
 Outcome: A new account is created, an existing user is logged in,
 or the current session is ended, depending on the selected action.
 
----
-## Minimal Viable Product (MVP)
-| Team Member     | Use Cases           |
-|-----------------|---------------------|
-| Rowan Parkinson | Use Cases 6, 7, 8   |
-| Niki Zhang      | Use Cases 1, 2, 3   |
-| Elya Fan        | Use Cases 5, 15     |
-| Gwen Gao        | Use Cases 9, 10, 11 |
-| Alex Heo        | Use Cases 13, 14    |
-| Kyra Park       | Use Cases 4, 12     |
 ---
 
 ## Entities
